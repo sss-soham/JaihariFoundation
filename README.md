@@ -62,19 +62,6 @@ Every translatable element carries a key, for example `<h1 data-i18n="hero.title
 
 To add a new line of text, write the English in `index.html` with a new `data-i18n` key, then add the Marathi under the same key in `js/i18n.js`.
 
-## Run it locally
-
-There is nothing to install or build. Clone the repo and serve the folder with any static server:
-
-```bash
-git clone https://github.com/sss-soham/JaihariFoundation.git
-cd JaihariFoundation
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-`npx serve .` or the VS Code Live Server extension work just as well. Opening `index.html` directly from disk also works for a quick look.
-
 ## Deployment
 
 The site is deployed by **GitHub Pages** straight from the `main` branch, root folder. There is no CI pipeline: every push to `main` goes live within a minute or two.
@@ -89,4 +76,10 @@ The site is deployed by **GitHub Pages** straight from the `main` branch, root f
 - Content, photos and videos courtesy of Jai Hari Foundation and Muktai Vasti Graha.
 - Fonts by their designers, via Google Fonts under the SIL Open Font License.
 
-The photos and videos show the children of the home and belong to the foundation. Please don't reuse them elsewhere.
+## Copyright
+
+© 2026 Jai Hari Foundation and Soham ([@sss-soham](https://github.com/sss-soham)). **All rights reserved.**
+
+This repository is public only so the website can be hosted and viewed. It is **not open source**. The code, design, text, logo, photos and videos may not be copied, cloned for reuse, modified, redistributed or used for another website, in whole or in part, without written permission. The photos and videos show the children of the home and must never be reused.
+
+For permission, write to jaiharifoundation@gmail.com. See [LICENSE](LICENSE).
