@@ -16,7 +16,7 @@ The home gives children of single parents and from financially struggling famili
 
 - **Bilingual, English and Marathi.** A small EN / मराठी toggle in the header switches the whole page instantly, with no reload. The choice is remembered for the next visit, and a phone set to Marathi opens the site in Marathi.
 - **Works without JavaScript.** English is written straight into the HTML, so the page reads fine with scripts off and search engines index real content. Marathi is layered on top by a small script.
-- **Mobile first.** Designed for phones first, since most visitors arrive from links shared on their phones, then scaled up for desktop.
+- **Mobile first.** Designed for phones first, since most people will open it on a phone, then scaled up for desktop.
 - **Fast and lightweight.** No framework, no build step and no third party scripts. Plain HTML, CSS and about 340 lines of JavaScript.
 - **Accessible.** Skip link, semantic landmarks, a menu that closes with Escape and reports `aria-expanded`, `aria-pressed` language buttons, alt text in both languages and colour contrast checked against WCAG AA.
 - **One long page** with sections for About, Our home, Admissions, Gallery, News, How to help, Transparency (registration numbers) and Contact.
